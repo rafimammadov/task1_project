@@ -1,0 +1,7 @@
+services:
+  qc:
+    build: .
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: ["python", "main.py", "--help"]

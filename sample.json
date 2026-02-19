@@ -1,0 +1,41 @@
+{
+  "call_id": "demo-1",
+  "segments": [
+    {
+      "speaker": "Operator",
+      "text": "Salam, Kontakt Home, operator Leyla, buyurun, necə kömək edə bilərəm?",
+      "start_time": 0.0,
+      "end_time": 3.5
+    },
+    {
+      "speaker": "Customer",
+      "text": "Mənim internetim işləmir.",
+      "start_time": 4.0,
+      "end_time": 5.0
+    },
+    {
+      "speaker": "Operator",
+      "text": "Nə vaxtdan problem var? Modem modeli nədir?",
+      "start_time": 5.5,
+      "end_time": 8.0
+    },
+    {
+      "speaker": "Operator",
+      "text": "Gəlin birlikdə yoxlayaq: modemi söndürüb-yandırın və kabeli yoxlayın.",
+      "start_time": 8.5,
+      "end_time": 13.0
+    },
+    {
+      "speaker": "Operator",
+      "text": "Əgər düzəlməsə, müraciəti qeydə alım və texnik 24 saat ərzində sizinlə əlaqə saxlayacaq.",
+      "start_time": 13.5,
+      "end_time": 18.0
+    },
+    {
+      "speaker": "Operator",
+      "text": "Təşəkkür edirəm, yaxşı gün!",
+      "start_time": 18.5,
+      "end_time": 19.5
+    }
+  ]
+}
